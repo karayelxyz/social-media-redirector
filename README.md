@@ -17,7 +17,7 @@
 You open a link from Instagram, X, TikTok or Threads. Instead of a login wall, the page arrives from a
 front-end that serves the same post, profile or video without an account — only the hostname changes.
 
-<p align="center"><img src="assets/store/screenshot-1-redirect.png" width="800" alt="An x.com link opening on a Nitter front-end"></p>
+<p align="center"><img src="assets/store/screenshot-1-redirect.png" width="800" alt="An x.com link opening on a shitter / teapawt front-end"></p>
 
 One switch per platform. Off means the site opens untouched: nothing is rewritten, nothing is sent
 anywhere.
@@ -27,7 +27,7 @@ anywhere.
 | Platform | Default | Also available |
 |---|---|---|
 | Instagram | `kg.lus.lu` | any kittygram instance |
-| X | `xnotme.com` | any Nitter instance |
+| X | `xnotme.com` | any shitter / teapawt instance |
 | TikTok | `exporttok.com` | `tikvib.com`, `viewtikstories.com` |
 | Threads | `shoelace.mint.lgbt` | — |
 

@@ -9,8 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Default Instagram instance is now `kg.lus.lu` (was `kittygram.irelephant.net`)
-- Default X instance is now `xnotme.com` (was `shitter.thepixora.com`). X points at a Nitter instance again, so the landing page card, README table and privacy policy name Nitter instead of shitter
+- Default X instance is now `xnotme.com` (was `shitter.thepixora.com`). The landing page card, README table, privacy policy and store artboards name the X front-ends `shitter / teapawt`
 - `host_permissions`, the popup/landing-page placeholders and the landing-page bookmarklet defaults follow the new hosts; the X instance-list chips are now labelled `shitter` (shitter instance list) and `teapawt` (its GitHub page)
+- Headline wording is now "Browse social media without logging in"; the popup screenshots (640x880), store artboards, promo tiles and README hero were regenerated for the current popup, with `@mrbeast` and kittygram post `DdUJEe4isoE` as examples
 
 ## [1.2.1] - 2026-10-27
 
@@ -22,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Instagram now redirects to **kittygram** instead of imginn. kittygram mirrors Instagram paths 1:1, so one host-swap rule replaces the six imginn-specific path rules (profiles, posts, reels, stories, tagged, root)
-- X now redirects to **shitter** (nitter fork) — default `shitter.thepixora.com`
+- X now redirects to **shitter** — default `shitter.thepixora.com`
 - Both Instagram and X front-end instances are now configurable from the popup ⚙ (Instagram gets its own gear)
 - TikTok front-end is configurable too: **exporttok** (default), **tikvib** or **viewtikstories**, each mapped with its own URL scheme (`/tiktok/account/…`, `/profile/…`, `/profile/…?tab=…`)
 - Instance list links in the popup are tappable chips ("official repository" / "unofficial"), not bare numbers
