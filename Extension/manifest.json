@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Social Media Redirector",
-  "version": "1.2.1",
+  "version": "1.2.3",
   "description": "Redirects Instagram, X, TikTok, Threads to alternative front-ends.",
   "homepage_url": "https://karayelxyz.github.io/social-media-redirector",
   "permissions": [
@@ -18,8 +18,8 @@
     "*://*.tiktok.com/*",
     "*://tiktok.com/*",
     "*://exporttok.com/*",
-    "*://kittygram.irelephant.net/*",
-    "*://shitter.thepixora.com/*",
+    "*://kg.lus.lu/*",
+    "*://xnotme.com/*",
     "*://www.threads.com/*",
     "*://threads.com/*",
     "*://shoelace.mint.lgbt/*"

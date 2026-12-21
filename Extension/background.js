@@ -8,8 +8,8 @@ const STORAGE_KEYS = {
 };
 
 const DEFAULT_INSTANCES = {
-  x:         'shitter.thepixora.com',
-  instagram: 'kittygram.irelephant.net',
+  x:         'xnotme.com',
+  instagram: 'kg.lus.lu',
   tiktok:    'exporttok.com',
 };
 

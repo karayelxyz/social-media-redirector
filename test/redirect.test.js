@@ -13,8 +13,8 @@ eval(defs + '\n' + allowPaths + '\n' +
   dm + '\n' + hh + '\n' + tk + '\n' + fr + '\n' + ff + '\n' +
   'function setInst(platform, domain) { instances[platform] = domain; }');
 
-const K = 'https://kittygram.irelephant.net';
-const N = 'https://shitter.thepixora.com';
+const K = 'https://kg.lus.lu';
+const N = 'https://xnotme.com';
 
 // Forward only. Turning a platform off must not map anything back.
 const tests = [
@@ -86,7 +86,7 @@ for (const gone of ['reverseDnrRules', 'reverseUrl', 'onBeforeNavigate']) {
 const popupSrc = fs.readFileSync(path.join(__dirname, '..', 'Extension', 'popup.js'), 'utf8');
 eval(popupSrc.match(/function hostOnly\(value, fallback\) \{[\s\S]*?\n\}/)[0]);
 for (const [raw, exp] of [
-  ['kittygram.irelephant.net', 'kittygram.irelephant.net'],
+  ['kg.lus.lu', 'kg.lus.lu'],
   ['https://kg.meowing.de/u?x=1', 'kg.meowing.de'],
   ['  SHITTER.Example.ORG  ', 'shitter.example.org'],
   ['', null],
@@ -106,7 +106,7 @@ eval(page.match(/function bookmarkletCode\(xInst, kitty, tiktok\) \{[\s\S]*?\n\}
 eval(page.match(/function hostOnly\(value, fallback\) \{[\s\S]*?\n\}/)[0]);
 
 function bm(url, tiktok = 'exporttok.com') {
-  const code = bookmarkletCode('shitter.thepixora.com', 'kittygram.irelephant.net', tiktok);
+  const code = bookmarkletCode('xnotme.com', 'kg.lus.lu', tiktok);
   let dest = null;
   const loc = {};
   Object.defineProperty(loc, 'href', { get: () => url, set: v => { dest = v; } });
@@ -115,12 +115,12 @@ function bm(url, tiktok = 'exporttok.com') {
 }
 
 const bmTests = [
-  ['https://www.instagram.com/u', 'https://kittygram.irelephant.net/u'],
-  ['https://www.instagram.com/p/XYZ', 'https://kittygram.irelephant.net/p/XYZ'],
-  ['https://www.instagram.com/accounts/login?next=%2Fp%2FXYZ', 'https://kittygram.irelephant.net/p/XYZ'],
+  ['https://www.instagram.com/u', 'https://kg.lus.lu/u'],
+  ['https://www.instagram.com/p/XYZ', 'https://kg.lus.lu/p/XYZ'],
+  ['https://www.instagram.com/accounts/login?next=%2Fp%2FXYZ', 'https://kg.lus.lu/p/XYZ'],
   ['https://www.instagram.com/explore/', null],
-  ['https://x.com/hashtag/foo', 'https://shitter.thepixora.com/search?f=tweets&q=%23foo'],
-  ['https://x.com/u?a=1', 'https://shitter.thepixora.com/u?a=1'],
+  ['https://x.com/hashtag/foo', 'https://xnotme.com/search?f=tweets&q=%23foo'],
+  ['https://x.com/u?a=1', 'https://xnotme.com/u?a=1'],
   ['https://www.tiktok.com/@u/video/123', 'https://exporttok.com/tiktok/account/viewer/@u/123'],
   ['https://www.tiktok.com/@u/video/123', 'https://viewtikstories.com/comments/123', 'viewtikstories.com'],
   ['https://www.tiktok.com/@u/video/123', 'https://www.tikvib.com/media/123', 'www.tikvib.com'],

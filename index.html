@@ -94,7 +94,6 @@
     background: rgba(88,166,255,.08); border: 1px solid var(--line);
     padding: 3px 7px; border-radius: 7px; color: #cfe2f6; word-break: break-all;
   }
-  .fork { color: var(--muted); font-size: .92em; }
   .arrow { color: var(--accent); font-weight: 700; }
   .note { font-size: .78rem; color: var(--muted); }
 
@@ -274,7 +273,7 @@
       </article>
       <article class="card">
         <h3>X</h3>
-        <p class="flow"><span class="host">x.com</span><span class="arrow">&rarr;</span><span class="host">shitter <span class="fork">(nitter fork)</span></span></p>
+        <p class="flow"><span class="host">x.com</span><span class="arrow">&rarr;</span><span class="host">nitter</span></p>
         <p class="note">Timelines, posts, hashtags and profiles.</p>
       </article>
       <article class="card">
@@ -312,15 +311,15 @@
       <div class="controls">
         <div class="field">
           <label for="x-input">X instance</label>
-          <input id="x-input" type="text" placeholder="shitter.thepixora.com" autocomplete="off" spellcheck="false">
+          <input id="x-input" type="text" placeholder="xnotme.com" autocomplete="off" spellcheck="false">
           <div class="inst-lists"><span class="inst-note">Find a working instance from these sources:</span>
-            <a class="chip" href="https://codeberg.org/shitter/shitter/wiki/Instances" target="_blank" rel="noopener" title="shitter instance list">official repository</a>
-            <a class="chip" href="https://status.d420.de/" target="_blank" rel="noopener" title="instance status page">unofficial</a>
+            <a class="chip" href="https://codeberg.org/shitter/shitter/wiki/Instances" target="_blank" rel="noopener" title="shitter instance list">shitter</a>
+            <a class="chip" href="https://github.com/4cuck/teapawt#teapawt" target="_blank" rel="noopener" title="teapawt front-end">teapawt</a>
           </div>
         </div>
         <div class="field">
           <label for="kitty-input">Instagram instance</label>
-          <input id="kitty-input" type="text" placeholder="kittygram.irelephant.net" autocomplete="off" spellcheck="false">
+          <input id="kitty-input" type="text" placeholder="kg.lus.lu" autocomplete="off" spellcheck="false">
           <div class="inst-lists"><span class="inst-note">Find a working instance from these sources:</span>
             <a class="chip" href="https://codeberg.org/irelephant/kittygram#instances" target="_blank" rel="noopener" title="kittygram instance list">official repository</a>
           </div>
@@ -349,7 +348,7 @@
 </div>
 
 <script>
-var DEFAULTS = { x: 'shitter.thepixora.com', kitty: 'kittygram.irelephant.net', tiktok: 'exporttok.com' };
+var DEFAULTS = { x: 'xnotme.com', kitty: 'kg.lus.lu', tiktok: 'exporttok.com' };
 
 // Standalone copy of the extension's routing, used to build the bookmarklet.
 function bookmarkletCode(xInst, kitty, tiktok) {

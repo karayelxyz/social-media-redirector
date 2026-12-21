@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.3] - 2026-12-21
+
+### Changed
+- Default Instagram instance is now `kg.lus.lu` (was `kittygram.irelephant.net`)
+- Default X instance is now `xnotme.com` (was `shitter.thepixora.com`). X points at a Nitter instance again, so the landing page card, README table and privacy policy name Nitter instead of shitter
+- `host_permissions`, the popup/landing-page placeholders and the landing-page bookmarklet defaults follow the new hosts; the X instance-list chips are now labelled `shitter` (shitter instance list) and `teapawt` (its GitHub page)
+
 ## [1.2.1] - 2026-10-27
 
 ### Changed

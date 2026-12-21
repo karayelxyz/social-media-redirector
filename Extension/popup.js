@@ -11,14 +11,14 @@ const SERVICES = [
 // Each link is rendered as a chip; the URL itself stays in the tooltip.
 const INSTANCE_INFO = {
   x: {
-    placeholder: 'shitter.thepixora.com',
+    placeholder: 'xnotme.com',
     links: [
-      ['official repository', 'https://codeberg.org/shitter/shitter/wiki/Instances'],
-      ['unofficial', 'https://status.d420.de/'],
+      ['shitter', 'https://codeberg.org/shitter/shitter/wiki/Instances'],
+      ['teapawt', 'https://github.com/4cuck/teapawt#teapawt'],
     ],
   },
   instagram: {
-    placeholder: 'kittygram.irelephant.net',
+    placeholder: 'kg.lus.lu',
     links: [
       ['official repository', 'https://codeberg.org/irelephant/kittygram#instances'],
     ],
