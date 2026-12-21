@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/readme-hero.png" alt="Social Media Redirector — read social media without login"></p>
+<p align="center"><img src="assets/readme-hero.png" alt="Social Media Redirector — browse social media without logging in"></p>
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/social-media-redirector/gckenkjdlidnignifbbobohimoilmgcg"><img src="assets/chrome.png" alt="Available in the Chrome Web Store" height="52"></a>
