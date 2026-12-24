@@ -76,21 +76,21 @@ jobs:
           AMO_JWT_SECRET: ${{ secrets.AMO_JWT_SECRET }}
         run: |
           if [ -z "$AMO_JWT_ISSUER" ] || [ -z "$AMO_JWT_SECRET" ]; then
-            echo "AMO_JWT_ISSUER or AMO_JWT_SECRET not set — skipping Firefox signing"
+            echo "AMO_JWT_ISSUER or AMO_JWT_SECRET not set - skipping Firefox signing"
             exit 0
           fi
           mkdir -p /tmp/firefox-out
           npx -y web-ext sign \
             --source-dir dist-firefox \
             --artifacts-dir /tmp/firefox-out \
-            --channel=unlisted \
+            --channel=listed \
             --api-key="$AMO_JWT_ISSUER" \
             --api-secret="$AMO_JWT_SECRET" && {
             echo "web-ext sign succeeded"
             cp /tmp/firefox-out/*.xpi social-media-redirector-firefox.xpi 2>/dev/null || true
             ls -la social-media-redirector-firefox.xpi
           } || {
-            echo "web-ext sign failed (version may already exist on AMO) — release continues without .xpi"
+            echo "web-ext sign did not complete (listed submissions can still be awaiting AMO review, or the version already exists on AMO) - release continues without .xpi"
           }
 
       - name: Create Release
