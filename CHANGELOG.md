@@ -13,6 +13,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `host_permissions`, the popup/landing-page placeholders and the landing-page bookmarklet defaults follow the new hosts; the X instance-list chips are now labelled `shitter` (shitter instance list) and `teapawt` (its GitHub page)
 - Headline wording is now "Browse social media without logging in"; the popup screenshots (640x880), store artboards, promo tiles and README hero were regenerated for the current popup, with `@mrbeast` and kittygram post `DdUJEe4isoE` as examples
 
+## [1.2.2] - 2026-12-25
+
+### Changed
+- Default Instagram instance is now `kg.lus.lu` (kittygram) and the default X instance is `xnotme.com` (shitter), replacing `kittygram.irelephant.net` and `shitter.thepixora.com`
+- `host_permissions` and the popup placeholders follow the new instances
+- X instance-list chips are now labelled `shitter` (shitter instance list) and `teapawt` (its GitHub page)
+
 ## [1.2.1] - 2026-10-27
 
 ### Changed
