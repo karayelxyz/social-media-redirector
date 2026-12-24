@@ -9,7 +9,7 @@ const STORAGE_KEYS = {
 
 const DEFAULT_INSTANCES = {
   x:         'xnotme.com',
-  instagram: 'kg.lus.lu',
+  instagram: 'kittygr.am',
   tiktok:    'exporttok.com',
 };
 

@@ -5,10 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.2.3] - 2026-12-21
+## [1.2.3] - 2026-12-25
 
 ### Changed
-- Default Instagram instance is now `kg.lus.lu` (was `kittygram.irelephant.net`)
+- Default Instagram instance is now `kittygr.am` (was `kg.lus.lu`, before that `kittygram.irelephant.net`)
 - Default X instance is now `xnotme.com` (was `shitter.thepixora.com`). The landing page card, README table, privacy policy and store artboards name the X front-ends `shitter / teapawt`
 - `host_permissions`, the popup/landing-page placeholders and the landing-page bookmarklet defaults follow the new hosts; the X instance-list chips are now labelled `shitter` (shitter instance list) and `teapawt` (its GitHub page)
 - Headline wording is now "Browse social media without logging in"; the popup screenshots (640x880), store artboards, promo tiles and README hero were regenerated for the current popup, with `@mrbeast` and kittygram post `DdUJEe4isoE` as examples

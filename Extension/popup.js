@@ -18,7 +18,7 @@ const INSTANCE_INFO = {
     ],
   },
   instagram: {
-    placeholder: 'kg.lus.lu',
+    placeholder: 'kittygr.am',
     links: [
       ['official repository', 'https://codeberg.org/irelephant/kittygram#instances'],
     ],
